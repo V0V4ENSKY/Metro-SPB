@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.sut.metro"},{"l":"ru.sut.metro.algo"},{"l":"ru.sut.metro.console"},{"l":"ru.sut.metro.model"},{"l":"ru.sut.metro.service"},{"l":"ru.sut.metro.ui"}];updateSearchResults();
