@@ -1,0 +1,281 @@
+/* Оформление приложения «Метро Петербурга» */
+
+.root {
+    -fx-font-size: 13.5px;
+    -fx-background-color: #F4F6FA;
+    -accent: #1F2E8C;
+    -accent-hover: #2B3DAD;
+    -accent-press: #17226B;
+    -text: #1B1F29;
+    -muted: #6B7280;
+    -border: #DDE2EA;
+}
+
+/* ---------- боковая панель ---------- */
+.sidebar {
+    -fx-pref-width: 400px;
+    -fx-min-width: 360px;
+    -fx-background-color: #F4F6FA;
+    -fx-border-color: transparent -border transparent transparent;
+}
+
+.sidebar-body {
+    -fx-padding: 14px;
+}
+
+.header {
+    -fx-background-color: -accent;
+    -fx-padding: 16px 20px;
+}
+
+.logo-letter {
+    -fx-text-fill: -accent;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.header-title {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+    -fx-font-size: 12.5px;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 16px;
+    -fx-border-color: -border;
+    -fx-border-radius: 16px;
+    -fx-padding: 14px 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.06), 8, 0, 0, 2);
+}
+
+.muted {
+    -fx-text-fill: -muted;
+}
+
+/* ---------- поля ввода станций ---------- */
+.station-input {
+    -fx-background-color: #F6F7FA;
+    -fx-background-radius: 12px;
+    -fx-border-color: -border;
+    -fx-border-radius: 12px;
+    -fx-padding: 4px 12px;
+    -fx-pref-height: 46px;
+}
+
+.station-input:focused-input {
+    -fx-background-color: white;
+    -fx-border-color: -accent;
+    -fx-border-width: 1.6px;
+}
+
+.station-field {
+    -fx-background-color: transparent;
+    -fx-font-size: 14.5px;
+    -fx-text-fill: -text;
+    -fx-prompt-text-fill: #9AA1AD;
+    -fx-padding: 6px 0;
+}
+
+/* ---------- кнопки ---------- */
+.primary-button {
+    -fx-background-color: -accent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 11px 20px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: -accent-hover;
+}
+
+.primary-button:pressed {
+    -fx-background-color: -accent-press;
+}
+
+.secondary-button {
+    -fx-background-color: #F0F2F7;
+    -fx-text-fill: -text;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 11px 20px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #E8ECF3;
+}
+
+.secondary-button:pressed {
+    -fx-background-color: #DCE1EA;
+}
+
+.icon-button {
+    -fx-background-color: white;
+    -fx-background-radius: 19px;
+    -fx-border-color: -border;
+    -fx-border-radius: 19px;
+    -fx-min-width: 38px;
+    -fx-min-height: 38px;
+    -fx-max-width: 38px;
+    -fx-max-height: 38px;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.10), 6, 0, 0, 1);
+}
+
+.icon-button:hover {
+    -fx-background-color: #F1F4F9;
+}
+
+.icon-button:pressed {
+    -fx-background-color: #E3E7EF;
+}
+
+/* ---------- сообщения и итог ---------- */
+.error-label {
+    -fx-text-fill: #C62828;
+    -fx-font-size: 12.5px;
+}
+
+.summary-time {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+/* ---------- лента маршрута ---------- */
+.route-scroll, .route-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: white;
+}
+
+.route-list {
+    -fx-padding: 4px 8px 8px 4px;
+}
+
+.route-header {
+    -fx-padding: 8px 0 2px 0;
+}
+
+.route-line-name {
+    -fx-font-weight: bold;
+}
+
+.route-station {
+    -fx-text-fill: -text;
+    -fx-font-size: 14px;
+}
+
+.route-endpoint {
+    -fx-text-fill: -text;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.route-closed {
+    -fx-text-fill: -muted;
+    -fx-font-size: 14px;
+}
+
+.transfer-card {
+    -fx-background-color: #FFF6DD;
+    -fx-background-radius: 10px;
+    -fx-padding: 6px 12px;
+}
+
+.transfer-title {
+    -fx-text-fill: #8A5A00;
+    -fx-font-weight: bold;
+}
+
+.transfer-where {
+    -fx-text-fill: #7A6A40;
+    -fx-font-size: 12px;
+}
+
+.line-badge {
+    -fx-background-radius: 9px;
+    -fx-padding: 1px 8px;
+    -fx-font-weight: bold;
+    -fx-font-size: 11.5px;
+}
+
+/* ---------- подсказки ---------- */
+.context-menu {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: -border;
+    -fx-border-radius: 10px;
+    -fx-padding: 4px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 12, 0, 0, 3);
+}
+
+.context-menu .menu-item {
+    -fx-background-radius: 8px;
+    -fx-padding: 6px 10px;
+}
+
+.context-menu .menu-item:focused {
+    -fx-background-color: #EEF1FB;
+}
+
+.context-menu .menu-item:focused .label {
+    -fx-text-fill: -text;
+}
+
+.suggest-name {
+    -fx-font-size: 14px;
+    -fx-text-fill: -text;
+}
+
+.suggest-line {
+    -fx-text-fill: -muted;
+    -fx-font-size: 12px;
+}
+
+.suggest-closed {
+    -fx-text-fill: #C62828;
+    -fx-font-size: 12px;
+}
+
+/* ---------- полосы прокрутки ---------- */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #C8CDD6;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #A0A7B4;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-pref-height: 0;
+    -fx-pref-width: 0;
+}
+
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+.tooltip {
+    -fx-background-color: #222630;
+    -fx-text-fill: white;
+    -fx-font-size: 12.5px;
+    -fx-background-radius: 6px;
+}
